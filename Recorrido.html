@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="es">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>EPSEL Chiclayo · Revisión 02</title
+  ><style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #eff4f5;
+      color: #133849;
+      font:
+        16px/1.5 "Segoe UI",
+        sans-serif;
+    }
+    header {
+      background: #0c2d42;
+      color: white;
+      padding: 40px 5% 29px;
+    }
+    h1 {
+      font-size: clamp(32px, 4vw, 54px);
+      letter-spacing: -0.04em;
+      line-height: 1.06;
+      margin: 13px 0;
+    }
+    p {
+      max-width: 810px;
+    }
+    header p {
+      color: #d2e6ed;
+      margin-bottom: 0;
+    }
+    b {
+      font-size: 13px;
+      color: #00776f;
+      letter-spacing: 0.06em;
+    }
+    header b {
+      color: #68ded3;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      display: flex;
+      gap: 24px;
+      background: white;
+      overflow: auto;
+      box-shadow: 0 2px 6px #0b2d4214;
+      padding: 16px 5%;
+    }
+    a {
+      font-weight: 600;
+      text-decoration: none;
+      color: inherit;
+    }
+    nav a:hover {
+      color: #008d86;
+    }
+    main {
+      margin: 0 auto;
+      width: 90%;
+      max-width: 1520px;
+      padding-bottom: 62px;
+    }
+    section {
+      scroll-margin-top: 4em;
+      padding-top: 32px;
+    }
+    h2 {
+      font-size: 28px;
+      margin: 3px 0 20px;
+      letter-spacing: -0.03em;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+      gap: 22px;
+    }
+    figure {
+      margin: 0;
+      background: #fff;
+      border: 1px solid #d6e2e5;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+      cursor: zoom-in;
+    }
+    figcaption {
+      padding: 12px 19px 17px;
+      font-weight: 600;
+    }
+    figcaption b {
+      display: block;
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+    section:first-child figure:first-child {
+      grid-column: 1/-1;
+    }
+    footer {
+      padding: 20px 5%;
+      background: #d6e9ea;
+    }
+    @media print {
+      nav {
+        display: none;
+      }
+      figure {
+        break-inside: avoid;
+      }
+      section {
+        break-before: page;
+      }
+    }
+  </style>
+  <body>
+    <header id="inicio">
+      <b>EPSEL &nbsp; / &nbsp; CHICLAYO &nbsp; &nbsp; • &nbsp; &nbsp; SEDE - PRINCIPAL</b>
+      <h1>Inspección de la sede</h1>
+      <p>
+        Capturas en sólido de Blender. Pulsar una imagen para abrir el PNG
+        original. Para repetir la vista, elige la capa indicada .
+      </p>
+    </header>
+    <nav>
+      <a href="#s0">Racks</a><a href="#s1">Posteriores</a
+      ><a href="#s2">Edificio</a><a href="#s3">Energía</a
+      ><a href="#s4">Carteles</a><a href="#s5">Oficinas</a>
+    </nav>
+    <main>
+      <section id="s0">
+        <b>01 &nbsp; / &nbsp; RACKS</b>
+        <h2>Inspección del centro de datos</h2>
+        <div class="grid">
+          <figure>
+            <a href="F201.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F201.png"
+                width="1200"
+                height="727"
+                alt="R1, R2 y R3 con mallas cerradas"
+            /></a>
+            <figcaption>
+              <b>CAPA 10 &nbsp; / &nbsp; F 201</b>R1, R2 y R3 con mallas
+              cerradas
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F557.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F557.png"
+                width="1200"
+                height="727"
+                alt="Inspección con hojas a 90°"
+            /></a>
+            <figcaption>
+              <b>CAPA 12 &nbsp; / &nbsp; F 557</b>Inspección con hojas a 90°
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F210.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F210.png"
+                width="1200"
+                height="727"
+                alt="DMZ · tránsito, web y proxy"
+            /></a>
+            <figcaption>
+              <b>CAPA 12 &nbsp; / &nbsp; F 210</b>DMZ · tránsito, web y proxy
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F516.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F516.png"
+                width="1200"
+                height="727"
+                alt="FW-CH-01 · fichas del ASA"
+            /></a>
+            <figcaption>
+              <b>CAPA 12 &nbsp; / &nbsp; F 516</b>FW-CH-01 · fichas del ASA
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F517.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F517.png"
+                width="1200"
+                height="727"
+                alt="Bandeja de datos y entradas superiores"
+            /></a>
+            <figcaption>
+              <b>CAPA 12 &nbsp; / &nbsp; F 517</b>Bandeja de datos y entradas
+              superiores
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F515.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F515.png"
+                width="1200"
+                height="727"
+                alt="SW-SRV-CH-01 · salidas por pares"
+            /></a>
+            <figcaption>
+              <b>CAPA 12 &nbsp; / &nbsp; F 515</b>SW-SRV-CH-01 · salidas por
+              pares
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="s1">
+        <b>02 &nbsp; / &nbsp; POSTERIORES</b>
+        <h2>De la toma de red a la alimentación</h2>
+        <div class="grid">
+          <figure>
+            <a href="F501.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F501.png"
+                width="1200"
+                height="727"
+                alt="R1 · comunicaciones y DMZ"
+            /></a>
+            <figcaption>
+              <b>CAPA 12 &nbsp; / &nbsp; F 501</b>R1 · comunicaciones y DMZ
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F505.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F505.png"
+                width="1200"
+                height="727"
+                alt="SRV-PROXY-CH-01 · red y alimentación"
+            /></a>
+            <figcaption>
+              <b>CAPA 12 &nbsp; / &nbsp; F 505</b>SRV-PROXY-CH-01 · red y
+              alimentación
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F510.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F510.png"
+                width="1200"
+                height="727"
+                alt="R1 · unión de ficha y puerto del proxy"
+            /></a>
+            <figcaption>
+              <b>CAPA 12 &nbsp; / &nbsp; F 510</b>R1 · unión de ficha y puerto
+              del proxy
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F502.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F502.png"
+                width="1200"
+                height="727"
+                alt="R2 · servidores y almacenamiento"
+            /></a>
+            <figcaption>
+              <b>CAPA 12 &nbsp; / &nbsp; F 502</b>R2 · servidores y
+              almacenamiento
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F506.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F506.png"
+                width="1200"
+                height="727"
+                alt="SRV-APP-CH-01 · red y alimentación"
+            /></a>
+            <figcaption>
+              <b>CAPA 12 &nbsp; / &nbsp; F 506</b>SRV-APP-CH-01 · red y
+              alimentación
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F511.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F511.png"
+                width="1200"
+                height="727"
+                alt="R2 · terminal de aplicaciones"
+            /></a>
+            <figcaption>
+              <b>CAPA 12 &nbsp; / &nbsp; F 511</b>R2 · terminal de aplicaciones
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F503.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F503.png"
+                width="1200"
+                height="727"
+                alt="R3 · servicios y gestión"
+            /></a>
+            <figcaption>
+              <b>CAPA 12 &nbsp; / &nbsp; F 503</b>R3 · servicios y gestión
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F507.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F507.png"
+                width="1200"
+                height="727"
+                alt="SRV-COR-CH-01 · red y alimentación"
+            /></a>
+            <figcaption>
+              <b>CAPA 12 &nbsp; / &nbsp; F 507</b>SRV-COR-CH-01 · red y
+              alimentación
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F512.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F512.png"
+                width="1200"
+                height="727"
+                alt="R3 · terminal de correo"
+            /></a>
+            <figcaption>
+              <b>CAPA 12 &nbsp; / &nbsp; F 512</b>R3 · terminal de correo
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F518.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F518.png"
+                width="1200"
+                height="727"
+                alt="SRV-BKP-CH-01 · almacenamiento de respaldo"
+            /></a>
+            <figcaption>
+              <b>CAPA 12 &nbsp; / &nbsp; F 518</b>SRV-BKP-CH-01 · almacenamiento
+              de respaldo
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F514.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F514.png"
+                width="1200"
+                height="727"
+                alt="R2 · salidas ocupadas y libres de la PDU"
+            /></a>
+            <figcaption>
+              <b>CAPA 12 &nbsp; / &nbsp; F 514</b>R2 · salidas ocupadas y libres
+              de la PDU
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="s2">
+        <b>03 &nbsp; / &nbsp; EDIFICIO</b>
+        <h2>Planta técnica y cierre del pasillo</h2>
+        <div class="grid">
+          <figure>
+            <a href="F044.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F044.png"
+                width="1200"
+                height="727"
+                alt="Anexo técnico en planta"
+            /></a>
+            <figcaption>
+              <b>CAPA 03 &nbsp; / &nbsp; F 044</b>Anexo técnico en planta
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F554.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F554.png"
+                width="1200"
+                height="727"
+                alt="Encuentro del tabique con Energía A"
+            /></a>
+            <figcaption>
+              <b>CAPA 03 &nbsp; / &nbsp; F 554</b>Encuentro del tabique con
+              Energía A
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F550.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F550.png"
+                width="1200"
+                height="727"
+                alt="Muro hacia la salida secundaria"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 550</b>Muro hacia la salida
+              secundaria
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F536.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F536.png"
+                width="1200"
+                height="727"
+                alt="Vista de regreso desde la salida"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 536</b>Vista de regreso desde la
+              salida
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F300.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F300.png"
+                width="1200"
+                height="727"
+                alt="Eaton SRCOOL33K · climatización"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 300</b>Eaton SRCOOL33K ·
+              climatización
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F521.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F521.png"
+                width="1200"
+                height="727"
+                alt="Retorno y pasos de aire del equipo"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 521</b>Retorno y pasos de aire del
+              equipo
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="s3">
+        <b>04 &nbsp; / &nbsp; ENERGÍA</b>
+        <h2>Cuadros, baterías y ampliación</h2>
+        <div class="grid">
+          <figure>
+            <a href="F345.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F345.png"
+                width="1200"
+                height="727"
+                alt="Energía A · dos conjuntos de UPS y banco"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 345</b>Energía A · dos conjuntos de
+              UPS y banco
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F346.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F346.png"
+                width="1200"
+                height="727"
+                alt="Energía B · un conjunto de UPS y banco"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 346</b>Energía B · un conjunto de UPS
+              y banco
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F347.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F347.png"
+                width="1200"
+                height="727"
+                alt="Frontal de UPS y banco APC"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 347</b>Frontal de UPS y banco APC
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F542.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F542.png"
+                width="1200"
+                height="727"
+                alt="Paso de servicio hacia la reserva"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 542</b>Paso de servicio hacia la
+              reserva
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F527.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F527.png"
+                width="1200"
+                height="727"
+                alt="Cuadro A · acometidas superiores"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 527</b>Cuadro A · acometidas
+              superiores
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F528.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F528.png"
+                width="1200"
+                height="727"
+                alt="Cuadro B · acometidas superiores"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 528</b>Cuadro B · acometidas
+              superiores
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F547.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F547.png"
+                width="1200"
+                height="727"
+                alt="A · lado posterior y conexiones"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 547</b>A · lado posterior y
+              conexiones
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F548.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F548.png"
+                width="1200"
+                height="727"
+                alt="B · conexión del banco a la UPS"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 548</b>B · conexión del banco a la
+              UPS
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F350.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F350.png"
+                width="1200"
+                height="727"
+                alt="Reserva de crecimiento · huella libre"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 350</b>Reserva de crecimiento ·
+              huella libre
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F529.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F529.png"
+                width="1200"
+                height="727"
+                alt="Reserva · entradas a caja y tapas ciegas"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 529</b>Reserva · entradas a caja y
+              tapas ciegas
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="s4">
+        <b>05 &nbsp; / &nbsp; CARTELES</b>
+        <h2>Accesos técnicos y señalización</h2>
+        <div class="grid">
+          <figure>
+            <a href="F532.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F532.png"
+                width="1200"
+                height="727"
+                alt="Identificación de los dos IDF"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 532</b>Identificación de los dos IDF
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F533.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F533.png"
+                width="1200"
+                height="727"
+                alt="IDF Comercial / Operaciones / TI"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 533</b>IDF Comercial / Operaciones /
+              TI
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F549.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F549.png"
+                width="1200"
+                height="727"
+                alt="Reverso del acceso de Administración y Dirección"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 549</b>Reverso del acceso de
+              Administración y Dirección
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F534.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F534.png"
+                width="1200"
+                height="727"
+                alt="Reverso del acceso de Comercial, Operaciones y TI"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 534</b>Reverso del acceso de
+              Comercial, Operaciones y TI
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F535.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F535.png"
+                width="1200"
+                height="727"
+                alt="Demarcación y agente limpio"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 535</b>Demarcación y agente limpio
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F360.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F360.png"
+                width="1200"
+                height="727"
+                alt="Demarcación · gabinete de operador"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 360</b>Demarcación · gabinete de
+              operador
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="s5">
+        <b>06 &nbsp; / &nbsp; OFICINAS</b>
+        <h2>Ajustes de mobiliario y espera</h2>
+        <div class="grid">
+          <figure>
+            <a href="F042.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F042.png"
+                width="1200"
+                height="727"
+                alt="Oficinas y atención en una planta"
+            /></a>
+            <figcaption>
+              <b>CAPA 03 &nbsp; / &nbsp; F 042</b>Oficinas y atención en una
+              planta
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F105.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F105.png"
+                width="1200"
+                height="727"
+                alt="Dos cajas y atención · eje de circulación"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 105</b>Dos cajas y atención · eje de
+              circulación
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F537.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F537.png"
+                width="1200"
+                height="727"
+                alt="Espera · información al usuario"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 537</b>Espera · información al
+              usuario
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="F120.png" target="_blank"
+              ><img
+                loading="lazy"
+                src="F120.png"
+                width="1200"
+                height="727"
+                alt="Operaciones · puestos y paso libre"
+            /></a>
+            <figcaption>
+              <b>CAPA 02 &nbsp; / &nbsp; F 120</b>Operaciones · puestos y paso
+              libre
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+    <footer>
+      Maqueta académica de telecomunicaciones &nbsp; · &nbsp; 43 capturas &nbsp;
+      · &nbsp; <a href="#inicio">Volver al inicio ↑</a>
+    </footer>
+  </body>
+</html>
